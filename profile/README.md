@@ -68,7 +68,7 @@ Axiom&Co is an **AI-native company**. We build digital work — a creative front
 
 [github.com/Axiom-Co-Dev/axiom-canvas-showcase-aurelle](https://github.com/Axiom-Co-Dev/axiom-canvas-showcase-aurelle)
 
-> A live concept site of contemporary Scandinavian luxury furniture and interiors, made with Axiom Canvas.
+> A live concept site of contemporary Scandinavian luxury furniture and interiors — crafted entirely with Axiom Canvas, to show what the framework can build.
 
 - Static multi-page HTML; Motion is the only animation engine.
 - Front-end only: no backend, no CMS.
@@ -99,7 +99,7 @@ One direction. Frontend first, backend second.
 
 **AURELLE** — [github.com/Axiom-Co-Dev/axiom-canvas-showcase-aurelle](https://github.com/Axiom-Co-Dev/axiom-canvas-showcase-aurelle) — live at https://axiom-canvas-showcase-aurelle.vercel.app.
 
-A live concept site of contemporary Scandinavian luxury furniture and interiors, made with Axiom Canvas; static multi-page HTML; Motion is the only animation engine; front-end only, no backend or CMS; concept site with original placeholder content.
+AURELLE is the Canvas showcase: a complete digital experience crafted entirely with Axiom Canvas, from creative direction to a finished, live site. The concept: contemporary Scandinavian luxury furniture and interiors; static multi-page HTML; Motion is the only animation engine; front-end only, no backend or CMS; original placeholder content.
 
 ---
 
