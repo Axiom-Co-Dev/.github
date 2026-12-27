@@ -70,10 +70,10 @@ Axiom&Co is an **AI-native company**. We build digital work — a creative front
 
 > A live concept site of contemporary Scandinavian luxury furniture and interiors — crafted entirely with Axiom Canvas, to show what the framework can build.
 
-- Static multi-page HTML; Motion is the only animation engine.
+
 - Front-end only: no backend, no CMS.
 - A concept site with original placeholder content.
-- Palette: bone #F4F1EB, sand #D6CABB, ink #242522, stone #777968, paper #FBFAF7; display type Cormorant Garamond, interface DM Sans.
+
 
 ---
 
