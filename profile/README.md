@@ -50,10 +50,10 @@
 <!-- Our Principles -->
 <section id="our-principles">
 <h2>Our Principles</h2>
-<table>
-<tr><td>Quality, uncompromised.</td><td>Human-led. AI-powered.</td><td>Trust built. Results driven.</td></tr>
-</table>
-</section>
+  
+- **Few things, done exceptionally well.**
+- **Intelligent by design. Precise by execution.**
+- **Trust built on transparency, with results we can measure.**
 
 <!-- The Axiom Standard -->
 <section id="the-axiom-standard">
@@ -79,7 +79,7 @@
 <td><strong>Axiom Studio</strong></td>
 <td>Live</td>
 <td>One intelligent workforce. Built to scale. Every dimension of digital growth, powered by intelligent automation and guided by human expertise.</td>
-<td>github.com/Axiom-Co-Dev/axiom-studio</td>
+<td><code>github.com/Axiom-Co-Dev/axiom-studio</code></td>
 </tr>
 <tr>
 <td><strong>Axiom Canvas</strong></td>
@@ -116,9 +116,9 @@
 <h2>Contact</h2>
 <strong>Axiom&Co</strong>
 <ul>
-<li><strong>Website:</strong> (add link)</li>
-<li><strong>Email:</strong> (add email)</li>
-<li><strong>LinkedIn:</strong> (add link)</li>
+<li><strong>Website:</strong> -_- </li>
+<li><strong>Email:</strong> -_- </li>
+<li><strong>LinkedIn:</strong> -_- </li>
 </ul>
 </footer>
 
