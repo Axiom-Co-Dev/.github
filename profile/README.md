@@ -77,7 +77,7 @@
 <tbody>
 <tr>
 <td><strong>Axiom Studio</strong></td>
-<td>Live</td>
+<td>In Progress</td>
 <td>One intelligent workforce. Built to scale. Every dimension of digital growth, powered by intelligent automation and guided by human expertise.</td>
 <td><code>github.com/Axiom-Co-Dev/axiom-studio</code></td>
 </tr>
